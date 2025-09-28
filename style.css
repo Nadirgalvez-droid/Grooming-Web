@@ -1,0 +1,101 @@
+/* Mossy Paws - Modern redesign */
+:root{
+  --bg: #fffdf8;
+  --accent: #6cc8a1;
+  --accent-2: #f4d6b6;
+  --muted: #6b6b6b;
+  --card: #ffffff;
+  --radius: 14px;
+  --glass: rgba(255,255,255,0.7);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  font-family: 'Lato', Arial, sans-serif;
+  margin:0; background:var(--bg); color:#222;
+  -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+  line-height:1.5;
+}
+
+.container{max-width:1100px;margin:0 auto;padding:0 20px;}
+
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:linear-gradient(90deg, rgba(255,255,255,0.9), rgba(255,255,255,0.85));backdrop-filter: blur(6px);box-shadow:0 1px 0 rgba(0,0,0,0.05);}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0;}
+.brand{display:flex;align-items:center;gap:12px;}
+.logo{width:56px;height:56px;border-radius:12px;object-fit:cover;box-shadow:0 6px 18px rgba(102,102,102,0.08);}
+.site-title{font-family:'Poppins',sans-serif;margin:0;font-size:20px;letter-spacing:0.2px}
+.tagline{margin:0;color:var(--muted);font-size:13px}
+
+/* Nav */
+.nav a{margin-left:18px;color:#333;text-decoration:none;font-weight:600;font-size:14px;opacity:0.95}
+.nav a:hover{color:var(--accent)}
+
+/* HERO */
+.hero{position:relative;min-height:60vh;display:flex;align-items:center;color:#fff;margin-bottom:30px;background-image:url('https://images.unsplash.com/photo-1507149833265-60c372daea22?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=3a3b2c1d4e5f6a7b8c9d0e1f2a3b4c5d');background-size:cover;background-position:center;border-bottom-left-radius:20px;border-bottom-right-radius:20px;overflow:hidden;}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg, rgba(18,18,18,0.2), rgba(18,18,18,0.4));mix-blend-mode:multiply;}
+.hero-content{position:relative;padding:80px 20px;text-align:left;max-width:720px;}
+.hero h2{font-family:'Poppins',sans-serif;font-size:40px;margin:0 0 10px;line-height:1.05}
+.hero p{margin:0 0 18px;color:rgba(255,255,255,0.92);font-size:16px}
+.accent{color:var(--accent);}
+
+/* Buttons */
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px;transition:transform .18s ease,box-shadow .18s ease;}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(108,200,161,0.18)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(108,200,161,0.22)}
+.btn-ghost{background:rgba(255,255,255,0.12);color:#fff;border:1px solid rgba(255,255,255,0.18)}
+
+/* SECTION */
+.section{padding:36px 0 56px;}
+.section-title{font-family:'Poppins',sans-serif;font-size:26px;margin:0 0 6px}
+.section-sub{color:var(--muted);margin:0 0 18px}
+
+/* CARDS */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:18px}
+.card{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:0 8px 30px rgba(15,15,15,0.06);transform:translateY(16px);opacity:0;transition:transform .6s cubic-bezier(.2,.9,.2,1),opacity .6s ease,box-shadow .2s;}
+.card-media img{width:100%;height:160px;object-fit:cover;display:block;transition:transform .45s ease}
+.card-body{padding:16px}
+.card h4{margin:0 0 8px;font-family:'Poppins',sans-serif;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:14px}
+
+/* hover */
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 46px rgba(15,15,15,0.12)}
+.card:hover .card-media img{transform:scale(1.06)}
+
+/* Booking */
+.booking{background:linear-gradient(180deg, rgba(255,255,255,0.6), rgba(244,214,182,0.12));border-radius:12px;margin:6px 0 36px;padding:22px;}
+.booking-inner{display:grid;grid-template-columns:1fr 420px;gap:20px;align-items:center}
+.booking-info h3{margin:0 0 6px;font-family:'Poppins',sans-serif'}
+.booking-widget .calendly-wrap{background:var(--card);border-radius:12px;overflow:hidden;height:420px;box-shadow:0 10px 30px rgba(15,15,15,0.06)}
+.booking-widget iframe{width:100%;height:100%;border:0}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 320px;gap:20px;align-items:start}
+.contact-form{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 8px 30px rgba(15,15,15,0.06)}
+.contact-form label{display:block;margin-bottom:12px;font-size:13px;color:var(--muted)}
+.contact-form input, .contact-form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #eee;font-size:14px;outline:none}
+.contact-info{background:linear-gradient(180deg, var(--card), var(--glass));padding:18px;border-radius:12px;box-shadow:inset 0 1px 0 rgba(255,255,255,0.6)}
+.contact-info h4{margin-top:0}
+.socials{display:flex;gap:10px;margin-top:12px}
+.social-icon{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:8px;background:#fff;border:1px solid #eee;color:var(--muted);text-decoration:none;box-shadow:0 6px 18px rgba(102,102,102,0.06)}
+
+/* Footer */
+.site-footer{padding:18px 0;background:transparent;color:var(--muted);text-align:center;border-top:1px solid rgba(0,0,0,0.03)}
+.small{font-size:12px;color:rgba(0,0,0,0.45)}
+
+/* reveal util */
+.reveal{will-change:transform,opacity;}
+
+/* Responsive */
+@media (max-width:900px){
+  .booking-inner{grid-template-columns:1fr; padding:10px 0}
+  .contact-grid{grid-template-columns:1fr; }
+  .hero-content{padding:60px 10px;text-align:center}
+  .nav{display:none}
+}
+@media (max-width:480px){
+  .hero h2{font-size:28px}
+  .card-media img{height:140px}
+  .logo{width:48px;height:48px}
+}

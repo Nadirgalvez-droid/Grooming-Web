@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mossy Paws Grooming</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="https://images.unsplash.com/photo-1558788353-f76d92427f16?q=80&w=200&auto=format&fit=crop&ixlib=rb-4.0.3&s=6d6d3c6ab6f6b2b8bf8b6a1f0f8d5b3a" alt="Mossy Paws logo" class="logo">
+        <div>
+          <h1 class="site-title">Mossy Paws</h1>
+          <p class="tagline">Professional Grooming for Happy Paws</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#services">Services</a>
+        <a href="#booking">Book</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home" aria-label="Welcome">
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <h2>Professional Grooming for <span class="accent">Happy Paws</span></h2>
+        <p>Calm, caring, and expert grooming for dogs of all sizes. We treat your pet like family.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#booking">Book Now</a>
+          <a class="btn btn-ghost" href="#services">Our Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="container section">
+      <h3 class="section-title">Our Services</h3>
+      <p class="section-sub">Tailored grooming packages for every coat and temperament.</p>
+      <div class="cards" id="service-cards">
+        <article class="card reveal">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=9b8d9e6c9a6f2d9b8b7c6d5e4f3a2b1c" alt="Full Groom">
+          </div>
+          <div class="card-body">
+            <h4>Full Groom</h4>
+            <p>Complete wash, haircut, ear cleaning, and finishing touches to keep your pup looking sharp.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507149833265-60c372daea22?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=3a3b2c1d4e5f6a7b8c9d0e1f2a3b4c5d" alt="Bath & Brush">
+          </div>
+          <div class="card-body">
+            <h4>Bath & Brush</h4>
+            <p>Gentle shampoo, detangling, and blow-dry to brighten coats and remove loose fur.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=9e6c3d2b1a0f8e7d6c5b4a3f2e1d0c9b" alt="Nail Trim">
+          </div>
+          <div class="card-body">
+            <h4>Nail Trimming</h4>
+            <p>Quick, calm nail trims to keep paws healthy and comfortable.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1525253086316-d0c936c814f8?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=7f6e5d4c3b2a1908e7d6c5b4a3f2e1d0" alt="Add-ons">
+          </div>
+          <div class="card-body">
+            <h4>Special Add-ons</h4>
+            <p>Teeth brushing, paw balm, de-shedding, flea treatments, and more to customize each visit.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section id="booking" class="booking section">
+      <div class="container booking-inner reveal">
+        <div class="booking-info">
+          <h3>Ready for a fresh pup?</h3>
+          <p>Book a stress-free appointment with our experienced groomers. We offer flexible times and a calm environment.</p>
+          <a href="#contact" class="btn btn-secondary">Contact Us</a>
+        </div>
+        <div class="booking-widget">
+          <!-- Calendly embed (replace "yourusername" with your Calendly username) -->
+          <div class="calendly-wrap" aria-hidden="false">
+            <iframe src="https://calendly.com/yourusername" title="Booking Calendly" frameborder="0" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="container section">
+      <h3 class="section-title">Contact Us</h3>
+      <div class="contact-grid reveal">
+        <form id="contactForm" class="contact-form" action="#" method="post" onsubmit="return handleContact(event)">
+          <label><span>Name</span><input type="text" name="name" required></label>
+          <label><span>Email</span><input type="email" name="email" required></label>
+          <label><span>Message</span><textarea name="message" rows="5" required></textarea></label>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <p class="form-note" id="formNote" aria-live="polite"></p>
+        </form>
+
+        <div class="contact-info">
+          <h4>Mossy Paws Grooming</h4>
+          <p>Email: <a href="mailto:info@mossypaws.com">info@mossypaws.com</a></p>
+          <p>Phone: (555) 123-4567</p>
+          <p>Hours: Mon–Sat 8:00am–5:00pm</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram" class="social-icon" title="Instagram">
+              <!-- Instagram SVG -->
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 6.5A4.5 4.5 0 1 0 16.5 13 4.5 4.5 0 0 0 12 8.5zm5.2-3.7a1.1 1.1 0 1 1-1.1 1.1 1.1 1.1 0 0 1 1.1-1.1z"></path></svg>
+            </a>
+            <a href="#" aria-label="Facebook" class="social-icon" title="Facebook">
+              <!-- Facebook SVG -->
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.5 9.9V14.7h-2.2V12h2.2V9.8c0-2.2 1.3-3.4 3.3-3.4.95 0 1.95.17 1.95.17v2.1h-1.07c-1.05 0-1.37.65-1.37 1.32V12h2.33l-.37 2.7h-1.96v7.2A10 10 0 0 0 22 12z"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 Mossy Paws Grooming — All rights reserved.</p>
+      <p class="small">Designed with care • Built for pets 🐾</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
